@@ -10,7 +10,15 @@
       "source": {
         "source": "git-subdir",
         "url": "https://github.com/fujidaiti/pubdoc-tools.git",
-        "path": "skill"
+        "path": "skill/plugin"
+      }
+    },
+    {
+      "name": "pubdoc-skill-experimental",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/fujidaiti/pubdoc-tools.git",
+        "path": "skill/plugin-experimental"
       }
     }
   ]
