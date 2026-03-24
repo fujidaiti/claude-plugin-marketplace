@@ -6,7 +6,7 @@
   },
   "plugins": [
     {
-      "name": "pubdoc-skill",
+      "name": "pubdoc-skills",
       "source": {
         "source": "git-subdir",
         "url": "https://github.com/fujidaiti/pubdoc-tools.git",
@@ -14,7 +14,7 @@
       }
     },
     {
-      "name": "pubdoc-skill-experimental",
+      "name": "pubdoc-skills-experimental",
       "source": {
         "source": "git-subdir",
         "url": "https://github.com/fujidaiti/pubdoc-tools.git",
