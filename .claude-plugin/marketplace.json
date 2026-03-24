@@ -1,0 +1,17 @@
+{
+  "name": "norelease-dev-plugins",
+  "owner": {
+    "name": "Daichi Fujita",
+    "email": "me@norelease.dev"
+  },
+  "plugins": [
+    {
+      "name": "pubdoc-skill",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/fujidaiti/pubdoc-tools.git",
+        "path": "skill"
+      }
+    }
+  ]
+}
