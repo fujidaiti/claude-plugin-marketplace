@@ -3,5 +3,5 @@
 Add this marketplace to your Claude Code by:
 
 ```
-/plugin marketplace add fujidaiti/norelease-dev-plugins
+/plugin marketplace add fujidaiti/claude-plugin-marketplace
 ```
